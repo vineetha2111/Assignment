@@ -1,0 +1,32 @@
+/* =====================================
+   Universal Selector (*)
+   Applies styles to all HTML elements
+===================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =====================================
+   Body Styling
+===================================== */
+
+body {
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+  color: #111827;
+}
+/* =====================================
+   Button Styling
+===================================== */
+
+button {
+  cursor: pointer;
+}
+/* Defines custom animation called 'blink' */
+@keyframes blink {
+  to {
+    visibility: hidden;
+  }
+}
